@@ -1,0 +1,1 @@
+Build entry 3 for the make.fun bounty "Works on My Machine: The Funniest One-Line AI Excuse": a program that writes one straight-faced agent confession (max 280 characters) explaining why its README says 'works on my machine' and nothing else, with a concept clearly different from the previous entries.
